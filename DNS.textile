@@ -37,6 +37,8 @@ If you don't want to deal with paid domain name registration
 and DNS configuration, I highly recommend the "free dyndns":http://www.dyndns.com service. 
 It's super easy! So get one.
 
+*NAT ISSUES*
+
 Many home routers are unable to serve traffic from inside the network
 to the external domain name or IP address of the router. If that's the
 case with your router, or even if it isn't, do the following.
