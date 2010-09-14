@@ -24,7 +24,7 @@ distribution, or any others, will likely break.
 This distribution is available as-is; there are neither guarantees
 nor support beyond the included documentation. 
 For issue reports, please use
-http://github.com/diva/diva-distribution/issues
+"http://github.com/diva/diva-distribution/issues":http://github.com/diva/diva-distribution/issues
 
 *For news, please "follow me on Twitter":http://twitter.com/divacanto*
 
