@@ -22,37 +22,6 @@ administrator account, whether you want account creation to be
 controlled by you or not, and the credentials for a Gmail account that
 will enable Wifi to send mail to you and your users.
 
-*SMTP*
-
-By default, Wifi sends mail via Gmail's SMTP secure server. If you
-wish to stick to this simple default, get an account in Gmail
-specifically for this purpose before running the configuration tool.
-
-You can easily change this default after the initial configuration by
-providing another SMTP server and account in
-  config-include/MyWorld.ini 
-(the obvious configuration variables starting with Smtp).
-
-*SSL UNDER MONO*
-
-(If you're in Windows, ignore this section; if you're in *ix, read on)
-
-SSL certificates are needed in order to send mail via Gmail.
-Unfortunately, mono has some issues regarding SSL certificates, so
-depending on which version of mono you have, your mileage with secure
-email may vary. 
-
-Before you run OpenSim, you need to import the certificates, like
-this:
-
-@$ mozroots --import --ask-remove@
-@$ certmgr -ssl smtps://smtp.gmail.com:465@
-    (answer yes to all the questions)
-
-If you find that Wifi is not sending emails, non-secure email,
-i.e. port 25, doesn't require SSL, so it will work if you can find
-such an SMTP server.
-
 *CONTROLLED VS UNCONTROLLED ACCOUNT CREATION*
 
 Wifi can create new accounts in two manners: uncontrolled and
@@ -88,3 +57,34 @@ That's it!
 
 From then on, new accounts that choose either one of the default
 avatars will get a copy of their appearances.
+
+*SMTP*
+
+By default, Wifi sends mail via Gmail's SMTP secure server. If you
+wish to stick to this simple default, get an account in Gmail
+specifically for this purpose before running the configuration tool.
+
+You can easily change this default after the initial configuration by
+providing another SMTP server and account in
+  config-include/MyWorld.ini 
+(the obvious configuration variables starting with Smtp).
+
+*SSL UNDER MONO*
+
+(If you're in Windows, ignore this section; if you're in *ix, read on)
+
+SSL certificates are needed in order to send mail via Gmail.
+Unfortunately, mono has some issues regarding SSL certificates, so
+depending on which version of mono you have, your mileage with secure
+email may vary. 
+
+Before you run OpenSim, you need to import the certificates, like
+this:
+
+@$ mozroots --import --ask-remove@
+@$ certmgr -ssl smtps://smtp.gmail.com:465@
+    (answer yes to all the questions)
+
+If you find that Wifi is not sending emails, non-secure email,
+i.e. port 25, doesn't require SSL, so it will work if you can find
+such an SMTP server.
