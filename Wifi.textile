@@ -120,8 +120,8 @@ like this:
 
 @AvatarAccount_<AvatarType> = "<FirstName> <LastName>"@
 
-Your users will see the option @<AvatarType>@. You then need to create the specified
-account(s), and dress it/them up as you want.
+Your users will see the option @<AvatarType>@ on the registration page. You 
+then need to create the specified account(s), and dress it/them up as you want.
 
 *TROUBLESHOOTING*
 
