@@ -1,4 +1,5 @@
 _Linux/Unix ONLY. Windows users don't need mono_
+(c) Crista Lopes. All rights reserved.
 
 There isn't one single set of instructions for installing mono on your
 Linux/Unix machine -- the installation depends on your flavour of
