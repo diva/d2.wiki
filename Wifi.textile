@@ -1,0 +1,53 @@
+_Instructions for configuring Wifi_
+
+Wifi is a web application specifically designed with the diva distro
+in mind. It's installation-free, and requires only a very simple
+configuration step. Features include:
+
+* Account creation, optionally controlled by the administrator
+* Account updates by both users and administrator
+* Account deletion by administrator
+* Password recovery via email
+* Simple user inventory management
+
+In the diva distro, Wifi comes embeded with the simulator itself. That
+is, by running the simulator you also run Wifi. The URL for Wifi is
+
+  http://your_domain_name:9000/wifi
+
+During the configuration process you will be asked a few simple
+questions about your Wifi, namely the name, password and email for the
+administrator account, whether you want account creation to be
+controlled by you or not, and the credentials for a Gmail account that
+will enable Wifi to send mail to you and your users.
+
+*SMTP*
+
+By default, Wifi sends mail via Gmail's SMTP secure server. If you
+wish to stick to this simple default, get an account in Gmail
+specifically for this purpose before running the configuration tool.
+
+You can easily change this default after the initial configuration by
+providing another SMTP server and account in
+  config-include/MyWorld.ini 
+(the obvious configuration variables starting with Smtp).
+
+*SSL UNDER MONO*
+
+(If you're in Windows, ignore this section; if you're in *ix, read on)
+
+SSL certificates are needed in order to send mail via Gmail.
+Unfortunately, mono has some issues regarding SSL certificates, so
+depending on which version of mono you have, your mileage with secure
+email may vary. 
+
+Before you run OpenSim, you need to import the certificates, like
+this:
+
+  $ mozroots --import --ask-remove
+  $ certmgr -ssl smtps://smtp.gmail.com:465
+    (answer yes to all the questions)
+
+If you find that Wifi is not sending emails, non-secure email,
+i.e. port 25, doesn't require SSL, so it will work if you can find
+such an SMTP server.
