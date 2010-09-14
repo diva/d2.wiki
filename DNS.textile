@@ -18,7 +18,7 @@ will likely prevent you from Hypergriding around.
 Domain names are extremelly easy to obtain and configure. You can buy
 your own from several vendors or you can get one for free from
 
-  http://dyndns.com
+  "DynDNS":http://dyndns.com
 
 If you don't want to deal with paid domain name registration
 and DNS configuration, I highly recommend the free dyndns service. 
