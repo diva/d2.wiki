@@ -1,3 +1,5 @@
+(c) Crista Lopes. All rights reserved.
+
 The Diva distribution is a binary distribution. As such, it is very
 simple to install. If you come across web pages with instructions for
 installing OpenSim, please keep this in mind -- this distribution does
