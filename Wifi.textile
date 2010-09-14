@@ -1,4 +1,5 @@
 _Instructions for configuring Wifi_
+(c) Crista Lopes. All rights reserved.
 
 Wifi is a web application specifically designed with the diva distro
 in mind. It's installation-free, and requires only a very simple
