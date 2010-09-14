@@ -22,7 +22,8 @@ administrator account, whether you want account creation to be
 controlled by you or not, and the credentials for a Gmail account that
 will enable Wifi to send mail to you and your users. Note that you MUST 
 provide at least the first and last names of the Admin account, or
-Wifi will be disabled.
+Wifi will be disabled. It doesn't matter if the account doesn't exist yet;
+Wifi will create it for you when it first runs.
 
 *CONTROLLED VS UNCONTROLLED ACCOUNT CREATION*
 
