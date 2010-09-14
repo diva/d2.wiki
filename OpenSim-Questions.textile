@@ -1,3 +1,5 @@
+(c) Crista Lopes. All rights reserved.
+
 While running OpenSim for the first time, you will be asked a few
 questions related to the "Estate" and the owner of the regions. Given
 that the diva distro comes with 4 regions, you will be asked some of
