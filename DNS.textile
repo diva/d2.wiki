@@ -30,7 +30,7 @@ former give a level of abstraction that isolates you from the many
 mistakes and router issues that the latter are prone to. Specifically, _with
 the new HG 1.5 security measures in place, the use of IP addresses in 
 certain home networks with certain routers will likely prevent you from 
-Hypergriding around._
+either login in or Hypergriding around._
 
 Domain names are extremelly easy to obtain and configure. You can buy
 your own from several vendors or you can get one for free from "DynDNS":http://www.dyndns.com
