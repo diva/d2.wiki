@@ -4,7 +4,7 @@ installing OpenSim, please keep this in mind -- this distribution does
 not need anything related to getting and compiling source code
 (e.g. git, nant, etc).
 
-Follow these 5 steps for installation of this OpenSim distribution.
+Follow these 5 (6 in *ix) steps for installation of this OpenSim distribution.
 
 [If Linux/Unix,
 0) Install Mono 2.4.2 or higher. See
