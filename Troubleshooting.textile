@@ -1,5 +1,4 @@
-1 - For MySQL related errors, see
-    [[ MySql|mysql ]], troubleshooting section
+1 - For MySQL related errors, see [[ MySql|mysql ]], troubleshooting section
 
 2 - In some Linux/Unix systems you may encounter issues running OpenSim
 because of missing packages for running mono. Please look at
