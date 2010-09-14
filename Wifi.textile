@@ -118,10 +118,10 @@ edit your configuration file (MyWorld.ini if diva distro, or any other if using 
 on a grid), and locate the [WifiService] section. Add the avatars types you want
 like this:
 
-AvatarAccount_<AvatarType> = "<FirstName> <LastName>"
+@AvatarAccount_<AvatarType> = "<FirstName> <LastName>"@
 
-Your users will see the option <AvatarType>. You need to create the specified
-account, and dress it up as you want.
+Your users will see the option @<AvatarType>@. You then need to create the specified
+account(s), and dress it/them up as you want.
 
 *TROUBLESHOOTING*
 
