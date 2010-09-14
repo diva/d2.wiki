@@ -36,8 +36,7 @@ Application is terminating: True
 If you encounter ODE issues, it's because the packaged libode.so is
 not appropriate for your system. In that case, you will have to
 compile the ODE library from source. At opensimulator.org there are
-very good instructions on how to do that:
-http://opensimulator.org/wiki/PhysicsEngines
+very good instructions on how to do that "here":http://opensimulator.org/wiki/PhysicsEngines
 
 After compiling, don't forget to copy the new library to the bin
 directory of the diva distribution, something like this:
