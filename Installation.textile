@@ -13,7 +13,7 @@ Follow these 5 steps for installation of this OpenSim distribution.
      OpenSim]
 
 1) Install MySQL and, optionally, MySQLAdmin. See
-     [[MySql]]
+     [[ MySql|mysql ]]
      for important instructions on how to setup MySQL for 
      this distribution.
 
