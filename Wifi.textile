@@ -5,6 +5,7 @@ in mind. It's installation-free, and requires only a very simple
 configuration step. Features include:
 
 * Account creation, optionally controlled by the administrator
+* Default avatars for new accounts
 * Account updates by both users and administrator
 * Account deletion by administrator
 * Password recovery via email
