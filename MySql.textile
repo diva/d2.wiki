@@ -1,4 +1,5 @@
 _Instructions for installing and configuring MySQL for diva distribution of OpenSim_
+(c) Crista Lopes. All rights reserved.
 
 1 - Install MySQL and, optionally, MySQLAdmin. See
     http://dev.mysql.com/downloads/
