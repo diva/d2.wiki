@@ -1,6 +1,6 @@
 Welcome to the d2 wiki! d2 is  the actual diva distribution project, the code that packages things. The binary distribution is what you want. Click on the tab “Downloads” and get the file diva-rNNN.zip.
 
-This project does not have the packaged opensim; that is hosted in another project, "http://github.com/diva/diva-distribution":http://github.com/diva/diva-distribution.
+This project does not have the packaged opensim+diva addons; that is hosted in another project, "http://github.com/diva/diva-distribution":http://github.com/diva/diva-distribution.
 
 
 *To install, please see [[Installation]]*
