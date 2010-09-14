@@ -24,7 +24,7 @@ Follow these 5 (6 in *ix) steps for installation of this OpenSim distribution.
      name.
 
 3) Create an account in gmail for sending email notifications. See
-     [[Wifi]]t 
+     [[ Wifi|wifi ]]
      for important instructions related to Wifi, a diva distro addon 
      for user registrations.
 
