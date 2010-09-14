@@ -1,35 +1,6 @@
 Welcome to the d2 wiki! d2 is  the actual diva distribution project, the code that packages things. This project does not have the packaged opensim; that is hosted in another project, http://github.com/diva/diva-distribution.
 The binary distribution is what you want. Click on the tab “Downloads” and get the file diva-rNNN.zip.
 
-Contents of the README file:
-
-You have downloaded Diva's binary distribution of OpenSim. 
-
-This distribution contains a simplified and pre-configured 
-version of OpenSim targeting Hypergrided standalone virtual 
-worlds. It contains:
-
-1) a subset of the cannonical OpenSim distribution. For the complete
-   distribution, please see
-   http://opensimulator.org/wiki/Download
-
-2) binaries only
-
-3) additional modules and tools that use external services
-   (such as search) and that make configuration and updates
-   as easy as possible. The source code of the additional
-   OpenSim addon modules can be found at
-   http://github.com/diva/diva-distribution/
-
-4) an embedded Web application for user registrations.
-
-5) preconfiguration for use of MySQL DB backend, ODE
-   physics, and a default world consisting of multiple regions
-
-6) additional content in the Library
-
-Please read LICENSE.txt before using this distribution of OpenSim.
-
 *To install, please see [[Installation]]*
 
 To run OpenSim you need: 
