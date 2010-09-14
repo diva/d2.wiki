@@ -22,7 +22,7 @@ Leave it as is in OpenSim.ini. Edit MyWorld.ini, add the section and
 override the variable, like this:
 
 @[ODEPhysicsSettings]@
-@    av_capsule_radius = 0.20@
+     @av_capsule_radius = 0.20@
 
 The Update tool migrates your own MyWorld.ini to the new installation
 preserving all the changes you have done.
