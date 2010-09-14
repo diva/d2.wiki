@@ -43,8 +43,8 @@ example, in my case, I have
 
 192.168.1.105   divacanto.dyndns.org
 
-on one of my home machines. This is the IP that my home router gives
-to the desktop where I run OpenSim.
+on one of my home machines. This is the IP that my home router usually 
+gives to the desktop where I run OpenSim, but sometimes it changes.
 
 I also run the viewer on that desktop. Using 192.168.1.105 would 
 work, but in this particular case, the entry on that desktop is:
