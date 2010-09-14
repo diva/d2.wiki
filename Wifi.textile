@@ -1,4 +1,4 @@
-_Instructions for configuring Wifi_
+_Instructions for configuring and customizing Wifi_
 (c) Crista Lopes. All rights reserved.
 
 Wifi is a web application specifically designed with the diva distro
@@ -95,6 +95,21 @@ this:
 If you find that Wifi is not sending emails, non-secure email,
 i.e. port 25, doesn't require SSL, so it will work if you can find
 such an SMTP server.
+
+*CUSTOMIZING WIFI*
+
+You can safely customize the following html files under WifiPages:
+
+- splash.html
+- header.html
+- footer.html
+- welcome.html
+- links.html
+
+Add your new images to the images folder.
+
+Do not change any of the other files, or Wifi may stop working.
+
 
 *TROUBLESHOOTING*
 
