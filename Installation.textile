@@ -69,7 +69,7 @@ OpenSim.exe in the new release.
 
 ------------------------------------------------------------------
 For advanced configuration options, please see
-[[Advanced]]
+[[ Advanced|advanced ]]
 
 ------------------------------------------------------------------
 
