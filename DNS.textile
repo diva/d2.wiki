@@ -34,16 +34,27 @@ permissions).
 
 Add an entry to the hosts file that looks like this
 
-local_IP       your_domain_name
+OpenSim_local_IP       your_domain_name
 
-local_IP should be the local network IP address of the machine where
-OpenSim is running. To find out this IP address, type 'ipconfig'
-(Windows) or 'ifconfig' (*ix) on the machine that runs OpenSim. 
-For example, in my case, I have
+OpenSim_local_IP should be the local network IP address of the machine
+where OpenSim is running. To find out this IP address, type 'ipconfig'
+(Windows) or 'ifconfig' (*ix) on the machine that runs OpenSim.  For
+example, in my case, I have
 
 192.168.1.105   divacanto.dyndns.org
 
-That's it!
+on one of my home machines. This is the IP that my home router gives
+to the desktop where I run OpenSim.
+
+I also run the viewer on that desktop. Using 192.168.1.105 would 
+work, but in this particular case, the entry on that desktop is:
+
+127.0.0.1   divacanto.dyndns.org
+
+If you run the viewer on the same machine as you run OpenSim, I
+recommend using the second entry (127.0.0.1), because you won't have
+to change it.
+
 
 *VERY IMPORTANT*
 
