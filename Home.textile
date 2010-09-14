@@ -26,7 +26,7 @@ physics, and a default world consisting of multiple regions
 
 5) additional content in the Library
 
-To install, please see Installation
+To install, please see [[Installation]]
 ******************************************
 To run OpenSim you need: - a computer running Linux or Windows with a good-size memory (>1G). To access other worlds in the Hypergrid you need: - an externally visible IP address or domain name. If you don’t know how to set up an externally visible IP address, this might help you: http://portforward.com/ You need to setup port forwarding on your router, so that all traffic to ports 9000 through 9010, TCP and UDP, is forwarded to the machine where your OpenSim runs.
 
