@@ -35,15 +35,14 @@ Please read LICENSE.txt before using this distribution of OpenSim.
 *** To install, please see [[Installation]] ***
 ******************************************
 
+To run OpenSim you need: 
 
- To run OpenSim you need: 
+- a computer running Linux or Windows with a good-size
+   memory (>1G). 
 
-  - a computer running Linux or Windows with a good-size
-    memory (>1G). 
+To access other worlds in the Hypergrid you need:
 
- To access other worlds in the Hypergrid you need:
-
-  - an externally visible IP address or domain name (preferred). 
+ - an externally visible IP address or domain name (preferred). 
     If you don't know how to set up an externally 
     visible IP address, this might help you:
     http://portforward.com/
