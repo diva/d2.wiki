@@ -1,3 +1,5 @@
+(c) Crista Lopes. All rights reserved.
+
 1 - For MySQL related errors, see [[ MySql|mysql ]], troubleshooting section
 
 2 - In some Linux/Unix systems you may encounter issues running OpenSim
