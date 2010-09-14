@@ -110,7 +110,7 @@ Add your new images to the images folder.
 
 Do not change any of the other files, or Wifi may stop working.
 
-*ADVANCED CONFIGURATION*
+*ADVANCED AVATAR CONFIGURATION*
 
 Wifi can support more than the 3 avatar types Male, Female and Neutral:
 you can have any number of pre-existing avatar types. In order to do that,
