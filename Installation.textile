@@ -49,10 +49,10 @@ Follow these 5 (6 in *ix) steps for installation of this OpenSim distribution.
      http://opensimulator.org
 
      For flattening the terrain, type:
-     terrain fill 21
+     $ terrain fill 21
 
      For shutting down, type
-     shutdown
+     $ shutdown
 
  That's it for OpenSim! For connecting the client to your world, see
  http://opensimulator.org/wiki/Connecting
