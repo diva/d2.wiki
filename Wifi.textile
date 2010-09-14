@@ -91,3 +91,9 @@ this:
 If you find that Wifi is not sending emails, non-secure email,
 i.e. port 25, doesn't require SSL, so it will work if you can find
 such an SMTP server.
+
+*TROUBLESHOOTING*
+
+if you got the r13458 release early on, you may run into an issue with
+the AdminLast configuration variable that disables Wifi all together.
+Please see "this":http://github.com/diva/diva-distribution/issues#issue/1 for how to fix it.
