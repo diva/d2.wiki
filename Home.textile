@@ -30,10 +30,7 @@ worlds. It contains:
 
 Please read LICENSE.txt before using this distribution of OpenSim.
 
-
-******************************************
-*** To install, please see [[Installation]] ***
-******************************************
+*To install, please see [[Installation]]*
 
 To run OpenSim you need: 
 
