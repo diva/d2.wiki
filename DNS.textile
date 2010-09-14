@@ -18,8 +18,7 @@ UDP ports 9000, 9001, 9002, 9003
 Next, you need to setup port forwarding on your router, so that all
 traffic to TCP port 9000 and UDP ports 9000--9003, is forwarded
 to the machine where your OpenSim runs. If you don't know how to
-do this, use Google. "This site":http://portforward.com/ is particularly
-informative.
+do this, use Google. "This site":http://portforward.com/ is particularly informative.
 
 *DOMAIN NAME*
 
