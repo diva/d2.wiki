@@ -42,7 +42,7 @@ Follow these 5 (6 in *ix) steps for installation of this OpenSim distribution.
      (If in Linux, type 
       $ mono OpenSim.exe)
      Answer the few questions that it asks. See 
-     [[OpenSim Questions]]
+     [[ OpenSim Questions|opensim-questions ]]
      for typical questions and answers.
 
      OpenSim has several console commands, you can learn about them in
