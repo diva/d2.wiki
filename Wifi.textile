@@ -44,9 +44,8 @@ email may vary.
 Before you run OpenSim, you need to import the certificates, like
 this:
 
-@$ mozroots --import --ask-remove
-
-$ certmgr -ssl smtps://smtp.gmail.com:465@
+@$ mozroots --import --ask-remove@
+@$ certmgr -ssl smtps://smtp.gmail.com:465@
     (answer yes to all the questions)
 
 If you find that Wifi is not sending emails, non-secure email,
