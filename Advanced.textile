@@ -1,4 +1,5 @@
 _Diva distribution advanced tips_
+(c) Crista Lopes. All rights reserved.
 
 You can change the value of any configuration variable included in the
 distribution, but you should do it by overriding them instead of
