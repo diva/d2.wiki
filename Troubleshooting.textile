@@ -13,8 +13,7 @@ the Open Dynamics Engine library, ODE.  For example,
 
 -------------------------
 07:58:59 - [PHYSICS]: creating OpenDynamicsEngine
-07:58:59 - [APPLICATION]:
-APPLICATION EXCEPTION DETECTED: System.UnhandledExceptionEventArgs
+07:58:59 - [APPLICATION]: APPLICATION EXCEPTION DETECTED: System.UnhandledExceptionEventArgs
 
 Exception: System.EntryPointNotFoundException: dInitODE
   at (wrapper managed-to-native) Ode.NET.d:InitODE ()
