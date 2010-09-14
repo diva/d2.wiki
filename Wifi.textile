@@ -112,10 +112,16 @@ Do not change any of the other files, or Wifi may stop working.
 
 *ADVANCED CONFIGURATION*
 
-Wifi can support more than the 3 avatar types Male, Female and Neutral.
-You can have any number of pre-existing avatar types. In order to do that,
+Wifi can support more than the 3 avatar types Male, Female and Neutral:
+you can have any number of pre-existing avatar types. In order to do that,
 edit your configuration file (MyWorld.ini if diva distro, or any other if using Wifi
-on a grid), and locate the [WifiService] section.
+on a grid), and locate the [WifiService] section. Add the avatars types you want
+like this:
+
+AvatarAccount_<AvatarType> = "<FirstName> <LastName>"
+
+Your users will see the option <AvatarType>. You need to create the specified
+account, and dress it up as you want.
 
 *TROUBLESHOOTING*
 
