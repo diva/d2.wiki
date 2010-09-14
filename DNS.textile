@@ -1,4 +1,5 @@
 _Instructions for configuring DNS for diva distribution of OpenSim_
+(c) Crista Lopes. All rights reserved.
 
 This note is critical to people running viewers in the same private
 network where OpenSim is running -- typically, home networks. If
