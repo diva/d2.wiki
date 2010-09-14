@@ -15,23 +15,16 @@ To access other worlds in the Hypergrid you need:
     
 ------------------------------------------
 
-This is an independent distribution configured in a special
-way. Upgrades to this distribution should be done with the Upgrade
-tool that is included. Manual upgrades from the canonical OpenSim
-distribution, or any others, will likely break.
+This is an independent distribution configured in a special way. Upgrades to this distribution should be done with the Upgrade tool that is included. Manual upgrades from the canonical OpenSim distribution, or any others, will likely break.
 
 ------------------------------------------
 
-This distribution is available as-is; there are neither guarantees
-nor support beyond the included documentation. 
-For issue reports, please use
-"http://github.com/diva/diva-distribution/issues":http://github.com/diva/diva-distribution/issues
+This distribution is available as-is; there are neither guarantees nor support beyond the included documentation. 
+For issue reports, please use "http://github.com/diva/diva-distribution/issues":http://github.com/diva/diva-distribution/issues
 
 *For news, please "follow me on Twitter":http://twitter.com/divacanto*
 
-The diva distro does not maintain email lists or registrations. If you
-want to keep in touch, receive notifications of new releases, etc.,
-the best way is to follow me on Twitter, or visit my Twitter page
-regularly.
+The diva distro does not maintain email lists or registrations. If you want to keep in touch, receive notifications of new releases, etc.,
+the best way is to follow me on Twitter, or visit my Twitter page regularly.
 
 
