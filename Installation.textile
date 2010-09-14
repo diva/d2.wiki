@@ -74,4 +74,4 @@ For advanced configuration options, please see
 ------------------------------------------------------------------
 
 For troubleshooting running OpenSim, please see
-[[Troubleshooting]]
+[[ Troubleshooting|troubleshooting ]]
