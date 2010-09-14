@@ -19,7 +19,7 @@ Follow these 5 (6 in *ix) steps for installation of this OpenSim distribution.
 
 2) Create a domain name for the machine where this OpenSim world
      runs. See
-     [[DNS]]
+     [[ DNS|dns ]]
      for important instructions on how to get and configure a domain
      name.
 
