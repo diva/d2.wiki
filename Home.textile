@@ -7,8 +7,7 @@ This project does not have the packaged opensim+diva addons; that is hosted in a
 
 To run OpenSim you need: 
 
-- a computer running Linux or Windows with a good-size
-   memory (>1G). 
+- a computer running Linux or Windows with a good-size memory (>1G). 
 
 To access other worlds in the Hypergrid you need:
 
