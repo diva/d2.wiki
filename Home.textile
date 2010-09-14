@@ -61,8 +61,7 @@ nor support beyond the included documentation.
 For issue reports, please use
 http://github.com/diva/diva-distribution/issues
 
-*For news, please follow me on Twitter*
-*http://twitter.com/divacanto*
+*For news, please "follow me on Twitter":http://twitter.com/divacanto*
 
 The diva distro does not maintain email lists or registrations. If you
 want to keep in touch, receive notifications of new releases, etc.,
