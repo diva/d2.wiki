@@ -16,12 +16,9 @@ the use of IP addresses in certain home networks with certain routers
 will likely prevent you from Hypergriding around.
 
 Domain names are extremelly easy to obtain and configure. You can buy
-your own from several vendors or you can get one for free from
-
-  "DynDNS":http://dyndns.com
-
+your own from several vendors or you can get one for free from "DynDNS":http://www.dyndns.com
 If you don't want to deal with paid domain name registration
-and DNS configuration, I highly recommend the free dyndns service. 
+and DNS configuration, I highly recommend the "free dyndns":http://www.dyndns.com service. 
 It's super easy! So get one.
 
 Many home routers are unable to serve traffic from inside the network
@@ -31,9 +28,7 @@ case with your router, or even if it isn't, do the following.
 In every computer of your private network that runs viewers, you
 must provide the DNS translation directly. This is done by adding an
 entry in the hosts file. All operating systems have a hosts file; see
-
-  http://en.wikipedia.org/wiki/Hosts_(file)
-
+"hosts file":http://en.wikipedia.org/wiki/Hosts_(file)
 for where to find this file and how to edit it (you need root
 permissions). 
 
