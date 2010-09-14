@@ -110,6 +110,12 @@ Add your new images to the images folder.
 
 Do not change any of the other files, or Wifi may stop working.
 
+*ADVANCED CONFIGURATION*
+
+Wifi can support more than the 3 avatar types Male, Female and Neutral.
+You can have any number of pre-existing avatar types. In order to do that,
+edit your configuration file (MyWorld.ini if diva distro, or any other if using Wifi
+on a grid), and locate the [WifiService] section.
 
 *TROUBLESHOOTING*
 
@@ -119,5 +125,7 @@ Please see "this":http://github.com/diva/diva-distribution/issues#issue/1 for ho
 
 *ACKNOWLEDGEMENTS*
 
+Marck has made major contributions to the functionality of Wifi.
 Ai Austin has contributed many useful suggestions for improving the
-graphic design of Wifi. Thank you!
+graphic design of Wifi. 
+Thank you all!
