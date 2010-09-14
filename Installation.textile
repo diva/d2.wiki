@@ -8,23 +8,23 @@ Follow these 5 steps for installation of this OpenSim distribution.
 
 [If Linux/Unix,
 0) Install Mono 2.4.2 or higher. See
-     doc/MONO.txt
+     [[Mono]]
      for important instructions on how to setup mono for
      OpenSim]
 
 1) Install MySQL and, optionally, MySQLAdmin. See
-     doc/MYSQL.txt
+     [[MySql]]
      for important instructions on how to setup MySQL for 
      this distribution.
 
 2) Create a domain name for the machine where this OpenSim world
      runs. See
-     doc/DNS.txt
+     [[DNS]]
      for important instructions on how to get and configure a domain
      name.
 
 3) Create an account in gmail for sending email notifications. See
-     doc/WIFI.txt 
+     [[Wifi]]t 
      for important instructions related to Wifi, a diva distro addon 
      for user registrations.
 
@@ -42,7 +42,7 @@ Follow these 5 steps for installation of this OpenSim distribution.
      (If in Linux, type 
       $ mono OpenSim.exe)
      Answer the few questions that it asks. See 
-     doc/OSQUESTIONS.txt
+     [[OpenSim Questions]]
      for typical questions and answers.
 
      OpenSim has several console commands, you can learn about them in
@@ -69,9 +69,9 @@ OpenSim.exe in the new release.
 
 ------------------------------------------------------------------
 For advanced configuration options, please see
-doc/ADVANCED.txt
+[[Advanced]]
 
 ------------------------------------------------------------------
 
 For troubleshooting running OpenSim, please see
-doc/TROUBLESHOOTING.txt
+[[Troubleshooting]]
