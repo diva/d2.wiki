@@ -58,8 +58,7 @@ NOTE: The 2 middle commands are only available for MySQl 5. If your installation
 
 
 ***********************
-*** TROUBLESHOOTING ***
-***********************
+TROUBLESHOOTING
 
 When you run OpenSim later on, you may encounter MySQL-related errors like this:
 
@@ -94,8 +93,8 @@ mysql> select Host, User from user;
 Create additional opensim accounts @ different variations of the hostname.
 
 ****************
-*** ADVANCED ***
-****************
+ADVANCED
+(This section is underspecified on purpose. This should only make sense for people who know MySQL. If you don't know where these variables are, then you probably shouldn't mess with them)
 
 If your virtual world often has many users logged in at the same time, and if you are familiar with MySQL, here are some recommended settings for it:
 
