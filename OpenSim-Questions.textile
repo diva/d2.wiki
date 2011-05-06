@@ -7,8 +7,8 @@ the questions multiple times. Here is a typical interaction:
 
 ...
 Your region is not part of an estate.
-Do you wish to join an existing estate? [no]: no  <---- first time
-New estate name [My Estate]: My Estate
+Do you wish to create an estate? [yes]: <---- <hit enter>
+New estate name [My Estate]: <--- <hit enter or choose name>
 ...
 The current estate has no owner set.
 Estate owner first name [Test]: Test
@@ -20,5 +20,5 @@ Email []: my@email.com
 The estate questions repeat for the other 3 regions.
 Typical answers are:
 
-Do you wish to join an existing estate? [no]: yes <---- other times
-Estate name to join [None]: My Estate
+Do you wish to join an existing estate? [yes]: <---- <hit enter>
+Estate name to join [My Estate]: <---- <hit enter or choose name>
