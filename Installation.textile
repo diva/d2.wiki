@@ -45,7 +45,8 @@ Follow these 5 (6 in *ix) steps for installation of this OpenSim distribution.
 
 *STEP 5*
 5) In bin, run OpenSim.exe, the application. This will start a
-     console application. For 64-bit machines run
+     console application. 
+     In versions prior to 0.7.3 (r18222) for 64-bit machines run
      OpenSim.32BitLaunch.exe instead.
      (If in Linux, type 
       $ mono OpenSim.exe)
