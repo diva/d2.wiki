@@ -1,4 +1,4 @@
-Welcome to the d2 wiki! The diva distribution is a distribution of OpenSim that contains a pre-configured hypergrided standalone server that you can run in your home or on a server somewhere. It contains the standard OpenSim plus a few addons and tools that make the process of running a virtual world a bit easier. 
+Welcome to the d2 wiki! The diva distribution is a distribution of OpenSim that contains a pre-configured hypergrided standalone server that you can run in your home or on a server somewhere. It contains the standard OpenSim plus a few addons and tools that make the process of running and upgrading your virtual world a bit easier. 
 
 The binary packages can be found "here":http://metaverseink.com/Downloads.html.
 
