@@ -1,6 +1,6 @@
 Welcome to the d2 wiki! The diva distribution is a distribution of OpenSim that contains a pre-configured hypergrided standalone server that you can run in your home or on a server somewhere. It contains the standard OpenSim plus a few addons and tools that make the process of running a virtual world a bit easier. 
 
-The binary packages can be found "http://metaverseink.com/Downloads.html":here.
+The binary packages can be found "here":http://metaverseink.com/Downloads.html.
 
 *To install, please see [[Installation]]*
 
@@ -21,4 +21,3 @@ For issue reports, please use "http://github.com/diva/d2/issues":http://github.c
 *For news, please "follow me on Twitter":http://twitter.com/divacanto*
 
 The diva distro does not maintain email lists or registrations. If you want to keep in touch, receive notifications of new releases, etc., the best way is to follow me on Twitter, or visit my Twitter page regularly.
-
