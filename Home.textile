@@ -16,7 +16,7 @@ This is an independent distribution configured in a special way. Upgrades to thi
 
 This distribution is available as-is; there are neither guarantees nor support beyond the included documentation. Please read the "https://github.com/diva/d2/blob/master/Configs/LICENSE.txt":license.
 
-For issue reports, please use "http://github.com/diva/diva-distribution/issues":http://github.com/diva/diva-distribution/issues
+For issue reports, please use "http://github.com/diva/d2/issues":http://github.com/diva/d2/issues
 
 *For news, please "follow me on Twitter":http://twitter.com/divacanto*
 
