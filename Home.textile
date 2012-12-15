@@ -1,13 +1,12 @@
-Welcome to the d2 wiki! d2 is  the actual diva distribution project, the code that packages things. The binary distribution is what you want. Click on the tab “Downloads” and get the most recent diva-rNNN.zip.
+Welcome to the d2 wiki! The diva distribution is a distribution of OpenSim that contains a pre-configured hypergrided standalone server that you can run in your home or on a server somewhere. It contains the standard OpenSim plus a few addons and tools that make the process of running a virtual world a bit easier. 
 
-This project does not have the packaged opensim+diva addons; that is hosted in another project, "http://github.com/diva/diva-distribution":http://github.com/diva/diva-distribution.
-
+The binary packages can be found "http://metaverseink.com/Downloads.html":here.
 
 *To install, please see [[Installation]]*
 
 To run OpenSim you need a computer running Linux or Windows with a good-size memory (>1G). 
 
-To access other worlds in the Hypergrid you need an externally visible IP address or domain name (preferred). 
+To access other worlds on the Hypergrid you need an externally visible IP address or domain name (preferred). 
     
 ------------------------------------------
 
@@ -15,11 +14,11 @@ This is an independent distribution configured in a special way. Upgrades to thi
 
 ------------------------------------------
 
-This distribution is available as-is; there are neither guarantees nor support beyond the included documentation. 
+This distribution is available as-is; there are neither guarantees nor support beyond the included documentation. Please read the "https://github.com/diva/d2/blob/master/Configs/LICENSE.txt":license.
+
 For issue reports, please use "http://github.com/diva/diva-distribution/issues":http://github.com/diva/diva-distribution/issues
 
 *For news, please "follow me on Twitter":http://twitter.com/divacanto*
 
 The diva distro does not maintain email lists or registrations. If you want to keep in touch, receive notifications of new releases, etc., the best way is to follow me on Twitter, or visit my Twitter page regularly.
-
 
