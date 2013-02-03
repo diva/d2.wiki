@@ -1,6 +1,6 @@
 ## Description
 
-This addon provides a mechanism for showing the Terms of Service to both local and foreign users. Upon their first login into the world, users are presented with a web page that has the TOS and Accept/Decline buttons. The user has 5 minutes to accept the TOS. If that time expires, or if the user declines, she will be logged out of the world. Acceptance will be persistently stored, and the user won't be asked again.
+This addon provides a mechanism for showing the Terms of Service (TOS) to both local and foreign users. Upon their first login into the world, users are presented with a web page that has the TOS and Accept/Decline buttons. The user has 5 minutes to accept the TOS. If that time expires, or if the user declines, she will be logged out of the world. Acceptance will be persistently stored, and the user won't be asked again.
 
 ## Configuration
 
