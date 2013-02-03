@@ -4,7 +4,7 @@ The binary packages can be found "here":http://metaverseink.com/Downloads.html.
 
 *To install, please see [[Installation]]*
 
-*Then see [[Addons]] for information about additional features of D2*
+*See [[Addons]] for information about additional features of D2*
 
 To run OpenSim you need a computer running Linux or Windows with a good-size memory (>1G). 
 
