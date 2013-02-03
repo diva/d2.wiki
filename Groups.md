@@ -49,7 +49,7 @@ There are some limitations for what we can currently do with membership over the
 * Groups can have foreign members
 * Foreign members can receive notices and attachments in those notices when they are in their home worlds
 
-Everything else is not guaranteed to work well in the current version.
+Everything else is not guaranteed to work well in the current version. Improvements will come in future releases.
 
 ## Database Tables
 
