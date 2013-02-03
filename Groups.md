@@ -24,10 +24,9 @@ The configuration section for Diva Groups is [Groups], and it's included in the 
       MessageOnlineUsersOnly = True  
 
       ;; Support for group notices? (True by default)  
-
       NoticesEnabled = True  
-      ;; What users can create groups? The default is User Level 100 (Wifi Administrator account, and above -- Gods)  
 
+      ;; What users can create groups? The default is User Level 100 (Wifi Administrator account, and above -- Gods)  
       ;; (You can set the User Level for any user in the Wifi web app)  
       LevelGroupCreate = 100  
 
