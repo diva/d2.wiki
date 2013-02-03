@@ -39,7 +39,7 @@ Diva Groups and Flotsam Groups use completely different database tables, so if y
 
 ## Groups and the Hypergrid
 
-Diva Groups support membership across the Hypergrid, although this functionality is still under development. For the time being, sending messages to a group with many foreign members may negatively impact the performance of your world, so it is recommended that you cap the number of foreign members to 10 or so until this is optimized. When a foreign user is added to a group, there is usually an additional confirmation step when that person returns home.
+Diva Groups supports membership across the Hypergrid, although this functionality is still under development. For the time being, sending messages to a group with many foreign members may negatively impact the performance of your world, so it is recommended that you cap the number of foreign members to 10 or so until this is optimized. When a foreign user is added to a group, there is usually an additional confirmation step when that person returns home.
 
 There are some limitations for what we can currently do with membership over the Hypergrid. Here is a list of what can be done:
 
@@ -47,3 +47,8 @@ There are some limitations for what we can currently do with membership over the
 * Foreign members can receive notices and attachments in those notices when they are in their home worlds
 
 Everything else is not guaranteed to work well in the current version.
+
+## Database Tables
+
+Diva Groups creates several additional database tables that start with the prefix "diva_groups_".
+
