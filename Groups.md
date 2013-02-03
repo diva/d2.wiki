@@ -30,15 +30,15 @@ The configuration section for Diva Groups is [Groups], and it's included in the 
       ;; (You can set the User Level for any user in the Wifi web app)  
       LevelGroupCreate = 100  
 
-## D2 and Flotsam Groups
+## D2 and Other Groups Addons
 
-Diva Groups is incompatible and mutually exclusive with the other popular implementation of groups, Flotsam. 
+Diva Groups is incompatible and mutually exclusive with the other implementations of groups. 
 
-If you are using Flotsam with your D2 installation and wish to continue to use it, then you need to disable Diva Groups. Do this by copying all your flotsam configuration variables (which are usually in OpenSim.ini) to MyWorld.ini. This will override Diva Groups and will allow you to continue to use Flotsam.
+If you are using another Groups addon (e.g. Flotsam) with your D2 installation and wish to continue to use it, then you need to disable Diva Groups. Do this by copying all your Groups configuration variables (which are usually in OpenSim.ini) to MyWorld.ini. This will override Diva Groups and will allow you to continue to use the addon you were using.
 
-There is currently no mechanism to copy the persistent data from Flotsam to Diva Groups. If you were using Flotsam groups and decide to stop using it, you will need to create and populate your groups again in Diva Groups.
+There is currently no mechanism to copy the persistent data from other Groups implementations to Diva Groups. If you were using another addon and decide to stop using it, you will need to create and populate your groups again in Diva Groups.
 
-Diva Groups and Flotsam Groups use completely different database tables, so if you use one or the other by accident nothing will be inconsistent.
+Diva Groups uses its own database tables, so if you use this or other Groups addons by accident nothing will be inconsistent.
 
 ## Groups and the Hypergrid
 
