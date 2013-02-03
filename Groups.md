@@ -34,7 +34,7 @@ The configuration section for Diva Groups is [Groups], and it's included in the 
 
 Diva Groups is incompatible and mutually exclusive with the other popular implementation of groups, Flotsam. 
 
-If you are already using Flotsam and wish to continue to use it, then you need to disable Diva Groups. Do this by copying all your flotsam configuration variables (which are usually in OpenSim.ini) to MyWorld.ini. This will override Diva Groups and will allow you to continue to use Flotsam.
+If you are using Flotsam with your D2 installation and wish to continue to use it, then you need to disable Diva Groups. Do this by copying all your flotsam configuration variables (which are usually in OpenSim.ini) to MyWorld.ini. This will override Diva Groups and will allow you to continue to use Flotsam.
 
 There is currently no mechanism to copy the persistent data from Flotsam to Diva Groups. If you were using Flotsam groups and decide to stop using it, you will need to create and populate your groups again in Diva Groups.
 
