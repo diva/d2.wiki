@@ -1,6 +1,6 @@
 ## Description
 
-This addon stores IMs sent to users who are offline.
+This addon stores IMs sent to users who are offline. The maximum number of stored IMs per user is 25.
 
 ## Configuration
 
