@@ -29,3 +29,5 @@ The configuration section for Diva TOS is [TOSModule], and it's included partly 
 
 
 ## How to Reset the TOS
+
+TOS acceptance is stored in the OpenSim table "griduser", column "TOS". If you change your TOS and wish all your users/visitors to accept a new one, simply make that column empty for all rows (or only for certain rows)
