@@ -10,7 +10,7 @@ D2 includes a free version of Diva groups, with the following limits:
 * 4 roles per group maximum
 * 50 members per group maximum
 
-These limits are within the spirit of D2 as a personal/small virtual world server. An unlimited version of Groups for larger worlds, including grids, is available for a fee. (There are also free alternatives that provide unlimited functionality, although with different kinds of constraints and limits. See [http://opensimulator.org/wiki/Enabling_Groups](http://opensimulator.org/wiki/Enabling_Groups))
+These limits are within the spirit of D2 as a personal/small virtual world server. An unlimited version of Groups for larger worlds, including grids, is available for a fee. (There are free alternatives with different kinds of constraints and limitations. See [http://opensimulator.org/wiki/Enabling_Groups](http://opensimulator.org/wiki/Enabling_Groups))
 
 ## Configuration Variables
 
