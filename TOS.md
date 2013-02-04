@@ -4,11 +4,11 @@ This addon provides a mechanism for showing the Terms of Service (TOS) to both l
 
 ## Configuration
 
-The configuration section for Diva TOS is [TOSModule], and it's included partly in the DivaPreferences.ini file and partly in MyWorld.ini. D2 has this addon disabled by default. Should you wish to change any configurable part, make your changes in MyWorld.ini. Here are the variables that can be changed, and an explanation of what they do:
+The configuration section for Diva TOS is [TOSModule], and it's included partly in the DivaPreferences.ini file and partly in MyWorld.ini. D2 has this addon enabled by default, and the default configuration shows the TOS only to foreign users. Should you wish to change any configurable part, make your changes in MyWorld.ini. Here are the variables that can be changed, and an explanation of what they do:
 
     [TOSModule]
-      ;; The TOS addon is disabled by default. To enable it, change it to true.
-      Enabled = false
+      ;; The TOS addon is enabled by default. To disable it, change it to false.
+      Enabled = true
 
       ;; How much time do the users have to accept the TOS before they get kicked out? (in minutes)
       Timeout = 5
