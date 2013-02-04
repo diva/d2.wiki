@@ -12,6 +12,8 @@ D2 includes a free version of Diva groups, with the following limits:
 
 These limits are within the spirit of D2 as a personal/small virtual world server. An unlimited version of Groups for larger worlds, including grids, is available for a fee. (For free alternatives with different kinds of constraints and limitations, see [http://opensimulator.org/wiki/Enabling_Groups](http://opensimulator.org/wiki/Enabling_Groups))
 
+Because this limited edition of Groups is meant for personal/small virtual worlds, by default, only users with special privileges can create the 2 groups. However, this can be changed -- see configuration below.
+
 ## Configuration Variables
 
 The configuration section for Diva Groups is [Groups], and it's included in the DivaPreferences.ini file. D2 has this addon enabled by default. Should you wish to change any configurable part, copy that section to MyWorld.ini and make your changes there. Here are the variables that can be changed, and an explanation of what they do:
