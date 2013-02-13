@@ -28,10 +28,10 @@ The configuration section for Diva Groups is [Groups], and it's included in the 
       ;; Support for group notices? (True by default)  
       NoticesEnabled = True  
 
-      ;; What users can create groups? The default is User Level 10 and above. (FYI Gods are Level 200)  
+      ;; What users can create groups? The default is User Level 0 and above. (FYI Gods are Level 200)  
       ;; You can set the Level for any user in the Wifi web app.
-      ;; Or you can set this var to 0 to enable any account to create the groups.
-      LevelGroupCreate = 10
+      ;; (FYI I set it to 10, because I want to be the only one creating the 2 groups.)
+      LevelGroupCreate = 0
 
 ## D2 and Other Groups Addons
 
