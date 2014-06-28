@@ -32,11 +32,8 @@ the new HG 1.5 security measures in place, the use of IP addresses in
 certain home networks with certain routers will likely prevent you from 
 either login in or Hypergriding around._
 
-Domain names are extremelly easy to obtain and configure. You can buy
-your own from several vendors or you can get one for free from "DynDNS":http://www.dyndns.com
-If you don't want to deal with paid domain name registration
-and DNS configuration, I highly recommend the "free dyndns":http://www.dyndns.com service. 
-It's super easy! So get one.
+Domain names are extremely easy to obtain and configure. You can buy
+your own from several vendors or you can get one for free (search for free domain names).
 
 *NAT ISSUES*
 
